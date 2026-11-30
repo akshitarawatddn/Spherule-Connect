@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spherule Connect | Community Impact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Spherule<span>Connect</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#volunteer" class="nav-button">Join Us</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">CONNECT • EMPOWER • TRANSFORM</p>
+
+            <h1>Small actions.<br>
+                <span>Big impact.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover community programs, support meaningful initiatives,
+                and become a part of positive change.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#programs" class="primary-button">Explore Programs →</a>
+                <a href="#about" class="secondary-button">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs section" id="programs">
+        <div class="section-heading">
+    <p class="eyebrow">OUR INITIATIVES</p>
+    <h2>Explore Our Programs</h2>
+    <p>Find initiatives that create opportunities and strengthen communities.</p>
+
+    <div class="program-controls">
+        <input
+            type="text"
+            id="programSearch"
+            placeholder="Search programs..."
+        >
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="education">Education</option>
+            <option value="health">Health & Well-being</option>
+            <option value="environment">Environment</option>
+            <option value="women">Women Empowerment</option>
+        </select>
+    </div>
+</div>
+
+        <div class="program-grid">
+
+            <div class="program-card" data-category="education"></div>
+                <div class="program-icon">📚</div>
+                <h3>Education</h3>
+                <p>Supporting learning, educational access and skill development.</p>
+                <a href="#volunteer">Learn More →</a>
+            </div>
+
+            <div class="program-card" data-category="health"></div>
+                <div class="program-icon">💚</div>
+                <h3>Health & Well-being</h3>
+                <p>Promoting awareness, wellness and healthier communities.</p>
+                <a href="#volunteer">Learn More →</a>
+            </div>
+
+            <div class="program-card" data-category="environment"></div>
+                <div class="program-icon">🌱</div>
+                <h3>Environment</h3>
+                <p>Encouraging sustainability and environmental responsibility.</p>
+                <a href="#volunteer">Learn More →</a>
+            </div>
+
+            <div class="program-card" data-category="women"></div>
+                <div class="program-icon">👩</div>
+                <h3>Women Empowerment</h3>
+                <p>Promoting opportunities, independence and inclusion.</p>
+                <a href="#volunteer">Learn More →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="about-content">
+            <p class="eyebrow">ABOUT THE INITIATIVE</p>
+            <h2>Building a better tomorrow, together.</h2>
+
+            <p>
+                Spherule Connect is a student-developed demonstration portal
+                designed to make community programs easier to explore and
+                volunteer opportunities easier to discover.
+            </p>
+
+            <p>
+                The platform brings program information and volunteer
+                registration together in one accessible digital space.
+            </p>
+
+            <a href="#volunteer" class="primary-button">Become a Volunteer →</a>
+        </div>
+    </section>
+
+    <!-- Volunteer Section -->
+<section id="volunteer">
+
+    <div class="volunteer-container">
+
+        <div class="volunteer-heading">
+            <span class="section-label">BE PART OF THE CHANGE</span>
+
+            <h2>Become a Volunteer</h2>
+
+            <p>
+                Your time, skills and compassion can make a meaningful
+                difference in someone's life. Join us in creating positive
+                change in communities.
+            </p>
+        </div>
+
+        <form id="volunteerForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="volunteerName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="volunteerName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="volunteerEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="volunteerEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="volunteerPhone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="volunteerPhone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="volunteerProgram">Interested Program</label>
+
+                    <select id="volunteerProgram" required>
+                        <option value="">Select a program</option>
+                        <option value="Education">Education</option>
+                        <option value="Health">Health & Well-being</option>
+                        <option value="Environment">Environment</option>
+                        <option value="Women Empowerment">Women Empowerment</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="volunteerMessage">
+                    Why would you like to volunteer?
+                </label>
+
+                <textarea
+                    id="volunteerMessage"
+                    rows="4"
+                    placeholder="Tell us a little about yourself and your interest..."
+                ></textarea>
+            </div>
+
+            <button type="submit" class="volunteer-submit">
+                Submit Application
+            </button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+    </div>
+
+</section>
+    <!-- Contact Section -->
+    <footer id="contact">
+        <div class="footer-content">
+            <h2>Spherule<span>Connect</span></h2>
+            <p>A student-developed community program portal prototype.</p>
+            <p class="footer-bottom">© 2026 Spherule Connect — Academic Demonstration Project</p>
+        </div>
+    </footer>
+    <!-- Program Details Popup -->
+<div class="modal" id="programModal">
+    <div class="modal-content">
+
+        <button class="modal-close" id="closeModal">&times;</button>
+
+        <div class="modal-icon" id="modalIcon">📚</div>
+
+        <h2 id="modalTitle">Program Name</h2>
+
+        <p id="modalDescription">
+            Program details will appear here.
+        </p>
+
+        <a href="#volunteer" class="primary-button" id="modalButton">
+            Get Involved
+        </a>
+
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
